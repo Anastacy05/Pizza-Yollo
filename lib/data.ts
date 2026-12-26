@@ -7,7 +7,7 @@ export const PRODUITS: Produit[] = [
   { id: "famille", type: "pack", nom: "Menu Dîner en Famille", prix: 20000, photo: "/pizzas/pizza6.png", detail: "1 pizza et 2 croque-monsieur." },
 ];
 export const VIANDES = ["Poulet", "Viande hachée", "Crevettes"];
-export const STYLES = ["defaut", "noel", "nouvel-an", "saint-valentin", "paques", "rentree", "ramadan", "tabaski"] as const;
+export const STYLES = ["defaut", "noel", "nouvel-an", "saint-valentin", "paques", "rentree", "ramadan"] as const;
 export type Style = (typeof STYLES)[number];
 // Ajouter ici les images de chaque style quand elles seront prêtes.
 export const icone = (s: Style) => (s === "defaut" ? "/pizzas/pizza.png" : `/styles/${s}.png`);
