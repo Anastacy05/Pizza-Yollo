@@ -1,5 +1,5 @@
 export type Produit = { id: string; type: "unite" | "pack"; nom: string; prix: number; photo: string; detail: string; actif?: boolean; contenu?: Record<string, number> };
-export type Commande = { user?: { nom: string } | null; id: string; moyen: string; transaction: string; jour: string; lieu: string; numero: string; total: number; statut: string; panier: { id: string; nom: string; viande: string; qte: number }[] };
+export type Commande = { user?: { nom: string } | null; id: string; moyen: string; transaction: string; jour: string; heure: string; lieu: string; numero: string; total: number; statut: string; panier: { id: string; nom: string; viande: string; qte: number }[] };
 export const PRODUITS: Produit[] = [
   { id: "princesse", type: "unite", nom: "Pizza Princesse", prix: 7000, photo: "/pizzas/pizza1.png", detail: "Généreuse et fondante." },
   { id: "verdure", type: "unite", nom: "Pizza Verdure", prix: 3500, photo: "/pizzas/pizza2.png", detail: "Épinards, herbes et mozzarella." },
