@@ -83,7 +83,7 @@ export default function Panier() {
           <span className="flex items-center gap-2"><Phone />Numéro</span>
           <input name="numero" type="tel" required className={champ} />
         </label>
-        <p><Coins /> Frais : {fcfa(LIVRAISON)} · À payer : {fcfa(total + LIVRAISON)}</p>
+        <p><span className="flex items-center gap-2"><Coins /> Frais : {fcfa(LIVRAISON)} · À payer : {fcfa(total + LIVRAISON)}</span></p>
         <button className="rounded-full bg-tomate px-6 py-3 text-white">Valider & Payer</button>
         <p role="status">{message}</p>
       </form>
