@@ -22,5 +22,4 @@ export const TEXTES: Record<Style, string> = {
   paques: "Pour Pâques, réunissez les vôtres autour d’une pizza généreuse. Chaque pâte est pétrie le matin, garnie généreusement puis cuite à la commande. Choisissez votre garniture, réservez votre créneau dès la veille et laissez la Cheffe Yollo s’occuper du reste.",
   rentree: "C’est la rentrée : faites-vous plaisir après les cours. Chaque pâte est pétrie le matin, garnie généreusement puis cuite à la commande. Choisissez votre garniture, réservez votre créneau dès la veille et laissez la Cheffe Yollo s’occuper du reste.",
   ramadan: "Ramadan Kareem : commandez à l’avance pour la rupture du jeûne. Chaque pâte est pétrie le matin, garnie généreusement puis cuite à la commande. Choisissez votre garniture, réservez votre créneau dès la veille et laissez la Cheffe Yollo s’occuper du reste.",
-  tabaski: "Bonne fête de Tabaski : des pizzas à partager en famille. Chaque pâte est pétrie le matin, garnie généreusement puis cuite à la commande. Choisissez votre garniture, réservez votre créneau dès la veille et laissez la Cheffe Yollo s’occuper du reste.",
 };

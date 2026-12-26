@@ -8,7 +8,7 @@ import Modal from "@/components/Modal";
 import Tableau from "@/components/Tableau";
 import { Commande, Produit, PRODUITS, STYLES, Style, fcfa } from "@/lib/data";
 
-const NOMS = ["Par défaut", "Noël", "Nouvel An", "Saint Valentin", "Pâques", "Rentrée scolaire", "Ramadan", "Tabaski"];
+const NOMS = ["Par défaut", "Noël", "Nouvel An", "Saint Valentin", "Pâques", "Rentrée scolaire", "Ramadan"];
 const champ = "block w-full rounded-lg border-2 border-braise p-2";
 
 async function reduire(f: File) {
