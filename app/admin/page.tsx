@@ -7,6 +7,7 @@ import CarteCommande from "@/components/CarteCommande";
 import Modal from "@/components/Modal";
 import Tableau from "@/components/Tableau";
 import { Commande, Produit, PRODUITS, STYLES, Style, fcfa } from "@/lib/data";
+import { Pencil, Trash } from "lucide-react";
 
 const NOMS = ["Par défaut", "Noël", "Nouvel An", "Saint Valentin", "Pâques", "Rentrée scolaire", "Ramadan"];
 const champ = "block w-full rounded-lg border-2 border-braise p-2";
@@ -95,8 +96,8 @@ export default function Admin() {
                 <div key={p.id} className="flex items-center gap-3 border-b border-corail py-4">
                   <input type="checkbox" aria-label="Visible au menu" checked={p.actif !== false} onChange={(e) => faire(sauverProduit({ ...p, actif: e.target.checked }))} className="size-6 accent-tomate" />
                   <span className="flex-1">{p.nom} · {fcfa(p.prix)}</span>
-                  <button onClick={() => ouvrir(p)} aria-label="Modifier">✏️</button>
-                  <button onClick={() => confirm(`Supprimer ${p.nom} ?`) && faire(supprimerProduit(p.id))} aria-label="Supprimer">🗑️</button>
+                  <button onClick={() => ouvrir(p)} aria-label="Modifier"><Pencil /></button>
+                  <button onClick={() => confirm(`Supprimer ${p.nom} ?`) && faire(supprimerProduit(p.id))} aria-label="Supprimer"><Trash /></button>
                 </div>
               ))}
               <button onClick={() => ouvrir({ id: crypto.randomUUID(), type, nom: "", prix: 0, photo: "", detail: "" })} className="mt-6 rounded-full bg-tomate px-6 py-3 text-white">+ Ajouter</button>

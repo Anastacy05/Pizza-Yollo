@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { ShoppingCart } from "lucide-react";
+import { Calendar, Clock, Coins, MapPin, Phone, ShoppingCart } from "lucide-react";
 import { commander } from "@/app/actions";
 import { useCatalogue } from "@/lib/serveur";
 import Image from "next/image";
@@ -67,11 +67,11 @@ export default function Panier() {
         </div>
       <form onSubmit={valider} className="max-md:order-3 space-y-6 rounded-3xl bg-white p-5 md:p-8 shadow-xl">
         <h2 className="text-4xl italic md:text-5xl">Ma Livraison</h2>
-        <label className="block">📅 Jour<input name="jour" type="date" min={demain} required className={champ} /></label>
-        <label className="block">🕑 Heure<input name="heure" type="time" min="14:00" required className={champ} /></label>
-        <label className="block">📍 Lieu<input name="lieu" required className={champ} /></label>
-        <label className="block">Numéro<input name="numero" type="tel" required className={champ} /></label>
-        <p>💵 Frais : {fcfa(LIVRAISON)} · À payer : {fcfa(total + LIVRAISON)}</p>
+        <label className="block"><Calendar /> Jour<input name="jour" type="date" min={demain} required className={champ} /></label>
+        <label className="block"><Clock /> Heure<input name="heure" type="time" min="14:00" required className={champ} /></label>
+        <label className="block"><MapPin /> Lieu<input name="lieu" required className={champ} /></label>
+        <label className="block"><Phone />Numéro<input name="numero" type="tel" required className={champ} /></label>
+        <p><Coins /> Frais : {fcfa(LIVRAISON)} · À payer : {fcfa(total + LIVRAISON)}</p>
         <button className="rounded-full bg-tomate px-6 py-3 text-white">Valider & Payer</button>
         <p role="status">{message}</p>
       </form>
