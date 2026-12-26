@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme {
+  --color-braise: #5c0a12;
+  --color-tomate: #c1121f;
+  --color-corail: #ef4b4b;
+}
+body { @apply bg-white text-braise font-serif; }
+body { @apply flex min-h-screen flex-col bg-[#fbe4e4] text-lg; }
+main { @apply w-full flex-1; }
+html, body { overflow-x: clip; }

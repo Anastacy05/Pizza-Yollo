@@ -1,0 +1,45 @@
+generator client { 
+  provider = "prisma-client-js" 
+}
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+model User {
+  id       String     @id @default(cuid())
+  nom      String
+  email    String     @unique
+  mdp      String
+  role     String     @default("client")
+  favoris  String[]   @default([])
+  commandes Commande[]
+}
+model Produit {
+  id      String  @id @default(cuid())
+  type    String
+  nom     String
+  prix    Int
+  photo   String
+  detail  String
+  actif   Boolean @default(true)
+  contenu Json?
+}
+model Commande {
+  id          String   @id @default(cuid())
+  jour        String
+  heure       String
+  lieu        String
+  numero      String
+  total       Int
+  moyen       String
+  transaction String
+  statut      String   @default("paiement à vérifier")
+  panier      Json
+  creee       DateTime @default(now())
+  user        User?    @relation(fields: [userId], references: [id])
+  userId      String?
+}
+model Reglage {
+  id    Int    @id @default(1)
+  style String @default("defaut")
+}
